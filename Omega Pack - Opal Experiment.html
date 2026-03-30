@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMEGA PACK | 100 Beats for $50</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        omegaRed: '#FF0000',
+                        omegaDark: '#0A0A0A',
+                        omegaGray: '#1A1A1A',
+                        omegaSilver: '#EDEDED',
+                    },
+                    fontFamily: {
+                        display: ['Outfit', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0A0A0A;
+            color: #EDEDED;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .red-glow {
+            text-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #FF0000 0%, #B30000 100%);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .btn-gradient:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(255, 0, 0, 0.4);
+            filter: brightness(1.1);
+        }
+        .section-fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .section-fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        video {
+            box-shadow: 0 0 50px rgba(255, 0, 0, 0.15);
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body class="font-body overflow-x-hidden">
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex flex-col items-center justify-center px-6 py-24 text-center overflow-hidden">
+        <!-- Background Accents -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full pointer-events-none">
+            <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-omegaRed/10 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-omegaRed/5 rounded-full blur-[120px]"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto section-fade-in" id="hero-content">
+            <h1 class="font-display font-900 text-6xl md:text-8xl lg:text-9xl tracking-tighter mb-4 red-glow">
+                OMEGA PACK
+            </h1>
+            <h2 class="font-display font-700 text-2xl md:text-4xl text-omegaSilver/90 mb-8 tracking-tight">
+                100 Beats. $50. Uncompromising Sound.
+            </h2>
+            <p class="text-lg md:text-xl text-omegaSilver/60 max-w-2xl mx-auto mb-12 font-light leading-relaxed">
+                A strictly limited collection engineered for the serious artist. Instant access to a massive, industry-ready catalog at an unprecedented value.
+            </p>
+            
+            <div class="flex flex-col items-center gap-4">
+                <a href="https://www.beatstars.com/beat/100-beats-for-49-the-omega-w-pack-500-copies-24493013" 
+                   target="_blank" 
+                   class="btn-gradient px-12 py-5 rounded-full text-xl font-bold tracking-wide uppercase">
+                    Buy Now
+                </a>
+                <p class="text-omegaRed font-display font-semibold tracking-widest text-sm uppercase animate-pulse-slow">
+                    Unlocks Sunday at 9PM CST
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Promo Section -->
+    <section class="py-24 px-6 bg-omegaDark relative section-fade-in">
+        <div class="max-w-6xl mx-auto">
+            <div class="relative group rounded-2xl overflow-hidden glass p-1">
+                <video 
+                    src="https://opal.google/board/blobs/5d1b784d-fa22-45a5-a06d-d7db95bea22f" 
+                    class="w-full h-auto aspect-video object-cover rounded-xl"
+                    autoplay 
+                    muted 
+                    loop 
+                    playsinline
+                ></video>
+            </div>
+            <div class="mt-8 text-center">
+                <p class="text-omegaSilver/40 font-display text-sm uppercase tracking-[0.3em]">Official Promotional Visual</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Section (Bento Inspired) -->
+    <section class="py-32 px-6 relative">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="glass p-10 rounded-3xl flex flex-col justify-between hover:border-omegaRed/30 transition-colors group section-fade-in">
+                <div>
+                    <div class="w-12 h-12 bg-omegaRed/10 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6 text-omegaRed" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"></path></svg>
+                    </div>
+                    <h3 class="font-display font-bold text-3xl mb-4">100 Premium Beats</h3>
+                    <p class="text-omegaSilver/60 leading-relaxed font-light">
+                        A relentless catalog of high-fidelity production. The foundation for your next era is already built.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="glass p-10 rounded-3xl flex flex-col justify-between border-omegaRed/20 bg-omegaRed/[0.03] section-fade-in">
+                <div>
+                    <div class="w-12 h-12 bg-omegaRed rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="font-display font-bold text-3xl mb-4">Only $50</h3>
+                    <p class="text-omegaSilver/60 leading-relaxed font-light">
+                        Unrivaled return on investment. Industry-standard sonics at a fraction of the cost. Pure value. No filler.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="glass p-10 rounded-3xl flex flex-col justify-between hover:border-omegaRed/30 transition-colors group section-fade-in">
+                <div>
+                    <div class="w-12 h-12 bg-omegaRed/10 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6 text-omegaRed" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="font-display font-bold text-3xl mb-4">Built for the Grind</h3>
+                    <p class="text-omegaSilver/60 leading-relaxed font-light">
+                        Perfectly balanced and mixed for chart-ready singles, cohesive mixtapes, and high-impact content drops.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgency / Exclusivity Section -->
+    <section class="py-24 px-6 section-fade-in">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-block px-4 py-1 border border-omegaRed/30 rounded-full mb-8">
+                <span class="text-omegaRed text-xs font-bold tracking-[0.4em] uppercase">Limited Window</span>
+            </div>
+            <h2 class="font-display font-bold text-4xl md:text-6xl mb-8 tracking-tight">
+                The Vault Opens Sunday.
+            </h2>
+            <p class="text-xl md:text-2xl text-omegaSilver/70 font-light mb-12 max-w-2xl mx-auto leading-relaxed">
+                Exclusivity is by design. The OMEGA PACK officially unlocks this <span class="text-omegaSilver font-bold">Sunday at 9PM CST</span>. 
+            </p>
+            <div class="h-px w-32 bg-omegaRed/50 mx-auto"></div>
+            <p class="mt-8 text-omegaSilver/50 italic font-light">
+                The window is narrow. The advantage is massive. Prepare to secure your sound.
+            </p>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="relative py-32 px-6 overflow-hidden bg-omegaDark">
+        <!-- Background Bloom -->
+        <div class="absolute inset-0 bg-omegaRed/5 radial-gradient"></div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto text-center section-fade-in">
+            <h2 class="font-display font-900 text-5xl md:text-7xl mb-6 tracking-tighter">
+                OMEGA PACK
+            </h2>
+            <p class="font-display text-2xl md:text-3xl text-omegaRed font-bold mb-12 tracking-wide">
+                100 Beats. $50. 
+            </p>
+            <p class="text-omegaSilver/60 mb-12 text-lg">
+                The ultimate sonic advantage awaits. Don't be left behind.
+            </p>
+            <a href="https://www.beatstars.com/beat/100-beats-for-49-the-omega-w-pack-500-copies-24493013" 
+               target="_blank" 
+               class="btn-gradient inline-block px-16 py-6 rounded-full text-2xl font-bold tracking-widest uppercase shadow-2xl">
+                Buy Now
+            </a>
+        </div>
+    </section>
+
+    <script>
+        // Simple Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.section-fade-in').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Trigger hero immediately
+        window.addEventListener('load', () => {
+            document.getElementById('hero-content').classList.add('visible');
+        });
+    </script>
+</body>
+</html>
